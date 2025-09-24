@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">helio</string>
+    <string name="listar_produtos">Listar produtos</string>
+    <string name="listar_usu_rios">Listar usuários</string>
+    <string name="txt_home">home</string>
+    <string name="txt_icon">icon</string>
+    <string name="txt_product">product</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
